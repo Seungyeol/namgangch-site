@@ -762,45 +762,62 @@
       white-space: nowrap;
     }
 
-    /* Section 4: Pastoral Staff Directory */
+    /* Section 4: Pastoral Staff Directory (Balanced 3x2 / 2x3 Grid) */
     .staff-directory {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
-      gap: 1.5rem 1.75rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem 1.25rem;
       list-style: none;
       margin: 2rem 0 0;
       padding: 0;
     }
 
+    @media (max-width: 680px) {
+      .staff-directory {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
     .staff-card {
-      border-top: 1.5px solid var(--ng-hairline);
-      padding-top: 1rem;
+      background: var(--ng-surface);
+      border: 1px solid var(--ng-hairline);
+      border-radius: 14px;
+      padding: 1.35rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
     }
 
     .staff-card:first-child {
-      border-top-color: var(--ng-forest);
+      border-color: var(--ng-forest);
+      box-shadow: inset 0 3px 0 0 var(--ng-forest);
+    }
+
+    .staff-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
     }
 
     .staff-en {
-      display: block;
       font-size: 0.68rem;
-      letter-spacing: 0.11em;
+      font-weight: 600;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--ng-gold);
-      margin-bottom: 0.2rem;
     }
 
     .staff-role {
-      display: block;
-      font-size: 0.82rem;
+      font-size: 0.86rem;
       color: var(--ng-muted);
-      margin-bottom: 0.3rem;
     }
 
     .staff-name {
       font-family: var(--ng-font-serif);
-      font-size: 1.2rem;
+      font-size: 1.28rem;
       font-weight: 700;
+      letter-spacing: 0.02em;
     }
 
     /* Section 5: Location & Official Info Ledger */
@@ -1257,33 +1274,45 @@
         <p class="section-desc">남강교회 예배와 다음 세대, 지역사회와 선교를 함께 섬기는 교역자입니다.</p>
         <ul class="staff-directory">
           <li class="staff-card">
-            <span class="staff-en" lang="en">Senior Pastor</span>
-            <span class="staff-role">담임목사</span>
+            <div class="staff-meta">
+              <span class="staff-en" lang="en">Senior Pastor</span>
+              <span class="staff-role">담임목사</span>
+            </div>
             <span class="staff-name">주요섭</span>
           </li>
           <li class="staff-card">
-            <span class="staff-en" lang="en">Associate Pastor</span>
-            <span class="staff-role">부목사</span>
+            <div class="staff-meta">
+              <span class="staff-en" lang="en">Associate Pastor</span>
+              <span class="staff-role">부목사</span>
+            </div>
             <span class="staff-name">박태열</span>
           </li>
           <li class="staff-card">
-            <span class="staff-en" lang="en">Education Minister</span>
-            <span class="staff-role">교육전도사</span>
+            <div class="staff-meta">
+              <span class="staff-en" lang="en">Education Minister</span>
+              <span class="staff-role">교육전도사</span>
+            </div>
             <span class="staff-name">주미가</span>
           </li>
           <li class="staff-card">
-            <span class="staff-en" lang="en">Education Minister</span>
-            <span class="staff-role">교육전도사</span>
+            <div class="staff-meta">
+              <span class="staff-en" lang="en">Education Minister</span>
+              <span class="staff-role">교육전도사</span>
+            </div>
             <span class="staff-name">함영욱</span>
           </li>
           <li class="staff-card">
-            <span class="staff-en" lang="en">Cooperating Pastor</span>
-            <span class="staff-role">협동목사</span>
+            <div class="staff-meta">
+              <span class="staff-en" lang="en">Cooperating Pastor</span>
+              <span class="staff-role">협동목사</span>
+            </div>
             <span class="staff-name">이강명</span>
           </li>
           <li class="staff-card">
-            <span class="staff-en" lang="en">Missionary</span>
-            <span class="staff-role">선교사</span>
+            <div class="staff-meta">
+              <span class="staff-en" lang="en">Missionary</span>
+              <span class="staff-role">선교사</span>
+            </div>
             <span class="staff-name">황영호</span>
           </li>
         </ul>
@@ -1314,8 +1343,8 @@
               <path d="M132 58 L385 152" stroke="#f7f4ee" stroke-width="4" stroke-linecap="round" />
               <!-- Oksu Station marker -->
               <circle cx="158" cy="134" r="6" fill="#204535" opacity="0.65" />
-              <rect x="106" y="146" width="104" height="22" rx="11" fill="#ffffff" />
-              <text x="158" y="161" text-anchor="middle" font-size="11" font-weight="600" fill="#204535" font-family="sans-serif">옥수역 (3호선·경의중앙)</text>
+              <rect x="82" y="146" width="152" height="24" rx="12" fill="#ffffff" />
+              <text x="158" y="162" text-anchor="middle" font-size="11" font-weight="600" fill="#204535" font-family="sans-serif">옥수역 (3호선·경의중앙)</text>
               <!-- Dokseodang-ro label -->
               <text x="382" y="68" font-size="10.5" fill="#6d695f" font-family="sans-serif">독서당로40길</text>
               <!-- Church Pin -->
