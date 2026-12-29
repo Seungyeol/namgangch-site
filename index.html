@@ -4,67 +4,87 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>기독교 한국 침례회 남강교회 | Namgang Church</title>
-  <meta name="description" content="1977년 창립, 서울특별시 성동구 옥수동에 위치한 기독교 한국 침례회 남강교회 및 부설 남강문화센터 공식 안내 페이지입니다.">
+  <title>남강교회 | 기독교 한국 침례회 · Namgang Church</title>
+  <meta name="description" content="1977년 창립, 서울특별시 성동구 옥수동에 위치한 기독교 한국 침례회 남강교회 및 부설 남강문화센터 공식 홈페이지입니다.">
+
+  <!-- Editorial Korean Serif + Display Numerals + Pretendard Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
   <style>
     :root {
       color-scheme: light dark;
 
-      --ng-bg-light: #faf8f4;
-      --ng-bg-dark: #171614;
+      /* Sanctuary Editorial Palette */
+      --ng-paper-light: #f8f5ef;
+      --ng-paper-dark: #141614;
       --ng-surface-light: #ffffff;
-      --ng-surface-dark: #21201d;
-      --ng-surface-soft-light: #f2efe9;
-      --ng-surface-soft-dark: #2a2824;
-      --ng-text-light: #1f1d1a;
-      --ng-text-dark: #eeebe4;
-      --ng-muted-light: #625d54;
-      --ng-muted-dark: #a6a095;
-      --ng-line-light: #e4dfd6;
-      --ng-line-dark: #383530;
-      --ng-brand-light: #2b5f47;
-      --ng-brand-dark: #7bc29f;
-      --ng-brand-ink-light: #ffffff;
-      --ng-brand-ink-dark: #10241b;
-      --ng-brand-soft-light: #e8f1ec;
-      --ng-brand-soft-dark: #21342b;
+      --ng-surface-dark: #1c1f1d;
+      --ng-linen-light: #efeae0;
+      --ng-linen-dark: #212522;
+      --ng-ink-light: #1a1d1a;
+      --ng-ink-dark: #f0ede6;
+      --ng-muted-light: #5c5a53;
+      --ng-muted-dark: #a6a39a;
+      --ng-hairline-light: rgba(26, 29, 26, 0.12);
+      --ng-hairline-dark: rgba(240, 237, 230, 0.14);
+      --ng-forest-light: #204535;
+      --ng-forest-dark: #88c9a8;
+      --ng-forest-soft-light: rgba(32, 69, 53, 0.08);
+      --ng-forest-soft-dark: rgba(136, 201, 168, 0.14);
+      --ng-gold-light: #9e7b44;
+      --ng-gold-dark: #d7b984;
 
-      --ng-bg: var(--ng-bg-light);
+      /* Fixed Dark Sanctuary Canvas (Hero & Footer) */
+      --ng-sanctuary-bg: #15221c;
+      --ng-sanctuary-bg-deep: #0f1914;
+      --ng-sanctuary-ink: #f6f2ea;
+      --ng-sanctuary-muted: rgba(246, 242, 234, 0.74);
+      --ng-sanctuary-line: rgba(246, 242, 234, 0.16);
+      --ng-sanctuary-gold: #d8bc88;
+
+      --ng-paper: var(--ng-paper-light);
       --ng-surface: var(--ng-surface-light);
-      --ng-surface-soft: var(--ng-surface-soft-light);
-      --ng-text: var(--ng-text-light);
+      --ng-linen: var(--ng-linen-light);
+      --ng-ink: var(--ng-ink-light);
       --ng-muted: var(--ng-muted-light);
-      --ng-line: var(--ng-line-light);
-      --ng-brand: var(--ng-brand-light);
-      --ng-brand-ink: var(--ng-brand-ink-light);
-      --ng-brand-soft: var(--ng-brand-soft-light);
+      --ng-hairline: var(--ng-hairline-light);
+      --ng-forest: var(--ng-forest-light);
+      --ng-forest-soft: var(--ng-forest-soft-light);
+      --ng-gold: var(--ng-gold-light);
+
+      --ng-font-serif: "Gowun Batang", "Noto Serif KR", Georgia, serif;
+      --ng-font-display: "Cormorant Garamond", "Gowun Batang", Georgia, serif;
+      --ng-font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --ng-bg: var(--ng-bg-dark);
+        --ng-paper: var(--ng-paper-dark);
         --ng-surface: var(--ng-surface-dark);
-        --ng-surface-soft: var(--ng-surface-soft-dark);
-        --ng-text: var(--ng-text-dark);
+        --ng-linen: var(--ng-linen-dark);
+        --ng-ink: var(--ng-ink-dark);
         --ng-muted: var(--ng-muted-dark);
-        --ng-line: var(--ng-line-dark);
-        --ng-brand: var(--ng-brand-dark);
-        --ng-brand-ink: var(--ng-brand-ink-dark);
-        --ng-brand-soft: var(--ng-brand-soft-dark);
+        --ng-hairline: var(--ng-hairline-dark);
+        --ng-forest: var(--ng-forest-dark);
+        --ng-forest-soft: var(--ng-forest-soft-dark);
+        --ng-gold: var(--ng-gold-dark);
       }
     }
 
     @supports (color: light-dark(white, black)) {
       :root {
-        --ng-bg: light-dark(var(--ng-bg-light), var(--ng-bg-dark));
+        --ng-paper: light-dark(var(--ng-paper-light), var(--ng-paper-dark));
         --ng-surface: light-dark(var(--ng-surface-light), var(--ng-surface-dark));
-        --ng-surface-soft: light-dark(var(--ng-surface-soft-light), var(--ng-surface-soft-dark));
-        --ng-text: light-dark(var(--ng-text-light), var(--ng-text-dark));
+        --ng-linen: light-dark(var(--ng-linen-light), var(--ng-linen-dark));
+        --ng-ink: light-dark(var(--ng-ink-light), var(--ng-ink-dark));
         --ng-muted: light-dark(var(--ng-muted-light), var(--ng-muted-dark));
-        --ng-line: light-dark(var(--ng-line-light), var(--ng-line-dark));
-        --ng-brand: light-dark(var(--ng-brand-light), var(--ng-brand-dark));
-        --ng-brand-ink: light-dark(var(--ng-brand-ink-light), var(--ng-brand-ink-dark));
-        --ng-brand-soft: light-dark(var(--ng-brand-soft-light), var(--ng-brand-soft-dark));
+        --ng-hairline: light-dark(var(--ng-hairline-light), var(--ng-hairline-dark));
+        --ng-forest: light-dark(var(--ng-forest-light), var(--ng-forest-dark));
+        --ng-forest-soft: light-dark(var(--ng-forest-soft-light), var(--ng-forest-soft-dark));
+        --ng-gold: light-dark(var(--ng-gold-light), var(--ng-gold-dark));
       }
     }
 
@@ -78,23 +98,33 @@
 
     body {
       margin: 0;
-      background: var(--ng-bg);
-      color: var(--ng-text);
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
-      font-size: 16px;
-      line-height: 1.7;
+      background: var(--ng-paper);
+      color: var(--ng-ink);
+      font-family: var(--ng-font-sans);
+      font-size: 1rem;
+      line-height: 1.72;
       word-break: keep-all;
       overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3 {
+      text-wrap: balance;
+    }
+
+    p {
+      text-wrap: pretty;
     }
 
     a {
-      color: var(--ng-brand);
+      color: inherit;
+      text-underline-offset: 0.25em;
       text-decoration-thickness: 1px;
-      text-underline-offset: 3px;
     }
 
-    a:focus-visible {
-      outline: 2px solid var(--ng-brand);
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--ng-gold);
       outline-offset: 3px;
       border-radius: 4px;
     }
@@ -103,31 +133,60 @@
       position: absolute;
       left: -9999px;
       top: 0;
-      background: var(--ng-brand);
-      color: var(--ng-brand-ink);
-      padding: 10px 16px;
-      z-index: 100;
-      text-decoration: none;
+      background: var(--ng-sanctuary-gold);
+      color: #141a16;
+      padding: 0.65rem 1rem;
       font-weight: 600;
+      text-decoration: none;
+      z-index: 200;
     }
 
     .skip-link:focus {
-      left: 12px;
-      top: 12px;
-      border-radius: 8px;
+      left: 1rem;
+      top: 1rem;
+      border-radius: 6px;
     }
 
-    .container {
+    .shell {
       width: 100%;
-      max-width: 940px;
+      max-width: 1080px;
       margin-inline: auto;
-      padding-inline: 20px;
+      padding-inline: clamp(1.25rem, 4vw, 2.5rem);
     }
 
-    /* Header */
+    /* ================= Header & Sanctuary Hero ================= */
+    .sanctuary-wrap {
+      position: relative;
+      background: var(--ng-sanctuary-bg);
+      color: var(--ng-sanctuary-ink);
+      overflow: hidden;
+    }
+
+    /* Architectural Light Beam & Soft Daylight Gradient (Church of the Light inspired) */
+    .sanctuary-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 68% 72% at 84% 18%, rgba(216, 188, 136, 0.24) 0%, rgba(216, 188, 136, 0.06) 45%, transparent 72%),
+        radial-gradient(ellipse 55% 65% at 15% 88%, rgba(47, 94, 72, 0.38) 0%, transparent 68%),
+        linear-gradient(160deg, #1b2c24 0%, #15221c 48%, #101a15 100%);
+    }
+
+    .sanctuary-aperture {
+      position: absolute;
+      right: clamp(-2rem, 4vw, 5rem);
+      top: 0;
+      bottom: 0;
+      width: min(46%, 460px);
+      pointer-events: none;
+      opacity: 0.55;
+    }
+
     .site-header {
-      background: var(--ng-surface);
-      border-bottom: 1px solid var(--ng-line);
+      position: relative;
+      z-index: 10;
+      border-bottom: 1px solid var(--ng-sanctuary-line);
     }
 
     .header-inner {
@@ -135,671 +194,1095 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px 24px;
-      padding-block: 16px;
+      gap: 0.75rem 1.5rem;
+      padding-block: 1.15rem;
     }
 
     .brand {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 0.75rem;
       text-decoration: none;
-      color: var(--ng-text);
     }
 
-    .brand-mark {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: var(--ng-brand);
-      color: var(--ng-brand-ink);
+    .brand-emblem {
+      width: 2.25rem;
+      height: 2.25rem;
+      border-radius: 999px;
+      border: 1px solid rgba(216, 188, 136, 0.55);
       display: grid;
       place-items: center;
+      color: var(--ng-sanctuary-gold);
       flex-shrink: 0;
     }
 
-    .brand-text {
+    .brand-lockup {
       display: flex;
       flex-direction: column;
-      line-height: 1.25;
+      line-height: 1.2;
     }
 
-    .brand-ko {
-      font-size: 1.05rem;
+    .brand-name {
+      font-family: var(--ng-font-serif);
+      font-size: 1.12rem;
       font-weight: 700;
-      letter-spacing: -0.02em;
+      letter-spacing: 0.02em;
     }
 
-    .brand-en {
+    .brand-sub {
       font-size: 0.72rem;
-      color: var(--ng-muted);
-      letter-spacing: 0.03em;
+      color: var(--ng-sanctuary-muted);
+      letter-spacing: 0.04em;
     }
 
     .site-nav ul {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px 18px;
+      gap: 0.35rem 1.5rem;
       list-style: none;
       margin: 0;
       padding: 0;
     }
 
     .site-nav a {
-      color: var(--ng-muted);
+      font-size: 0.9rem;
+      color: var(--ng-sanctuary-muted);
       text-decoration: none;
-      font-size: 0.92rem;
-      font-weight: 500;
-      padding-block: 4px;
+      padding-block: 0.25rem;
+      transition: color 0.2s ease;
     }
 
     .site-nav a:hover {
-      color: var(--ng-brand);
+      color: var(--ng-sanctuary-ink);
     }
 
-    /* Hero */
     .hero {
-      padding-block: 48px 42px;
-      border-bottom: 1px solid var(--ng-line);
-      background: linear-gradient(180deg, var(--ng-surface) 0%, var(--ng-bg) 100%);
+      position: relative;
+      z-index: 10;
+      padding-block: clamp(3.5rem, 7vw, 5.75rem) clamp(2.75rem, 5vw, 4rem);
     }
 
-    .badge {
-      display: inline-flex;
+    .hero-eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: var(--ng-brand-soft);
-      color: var(--ng-brand);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 16px;
+      gap: 0.75rem 1.25rem;
+      margin-bottom: 1.75rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ng-sanctuary-gold);
     }
 
-    h1 {
-      font-size: clamp(1.7rem, 3.6vw, 2.3rem);
-      line-height: 1.32;
-      letter-spacing: -0.025em;
-      margin: 0 0 12px;
+    .hero-eyebrow-rule {
+      width: 2.5rem;
+      height: 1px;
+      background: rgba(216, 188, 136, 0.55);
+      display: inline-block;
     }
 
-    .hero-en {
-      display: block;
-      font-size: 0.93rem;
-      font-weight: 500;
-      color: var(--ng-muted);
-      letter-spacing: 0;
-      margin-top: 6px;
+    .hero h1 {
+      font-family: var(--ng-font-serif);
+      font-size: clamp(2rem, 1.25rem + 2.9vw, 3.45rem);
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.25rem;
+      max-width: 18ch;
     }
 
-    .hero-desc {
-      max-width: 680px;
-      color: var(--ng-muted);
-      margin: 0 0 24px;
+    .hero-verse {
+      font-family: var(--ng-font-serif);
+      font-size: 1.02rem;
+      color: var(--ng-sanctuary-gold);
+      margin: 0 0 1.15rem;
+    }
+
+    .hero-lead {
+      max-width: 54ch;
       font-size: 1rem;
+      color: var(--ng-sanctuary-muted);
+      margin: 0 0 2.25rem;
+      line-height: 1.8;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 0.75rem;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 10px 18px;
-      border-radius: 10px;
-      font-size: 0.93rem;
+      gap: 0.5rem;
+      padding: 0.8rem 1.45rem;
+      border-radius: 999px;
+      font-size: 0.92rem;
       font-weight: 600;
       text-decoration: none;
       border: 1px solid transparent;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
-    .btn-primary {
-      background: var(--ng-brand);
-      color: var(--ng-brand-ink);
+    .btn-ivory {
+      background: var(--ng-sanctuary-ink);
+      color: #14211b;
     }
 
-    .btn-secondary {
-      background: var(--ng-surface);
-      color: var(--ng-text);
-      border-color: var(--ng-line);
+    .btn-ivory:hover {
+      background: #e9e1d2;
     }
 
-    .btn:hover {
-      opacity: 0.92;
+    .btn-ghost-light {
+      background: rgba(246, 242, 234, 0.06);
+      color: var(--ng-sanctuary-ink);
+      border-color: rgba(246, 242, 234, 0.3);
     }
 
-    /* Sections */
-    .section {
-      padding-block: 40px;
+    .btn-ghost-light:hover {
+      background: rgba(246, 242, 234, 0.14);
+      border-color: rgba(246, 242, 234, 0.55);
     }
 
-    .section + .section {
-      border-top: 1px solid var(--ng-line);
+    /* Hero Bottom Quick Ribbon */
+    .quick-ribbon {
+      position: relative;
+      z-index: 10;
+      border-top: 1px solid var(--ng-sanctuary-line);
+      background: rgba(15, 25, 20, 0.55);
     }
 
-    .section-head {
-      margin-bottom: 20px;
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      margin: 0;
+      padding: 0;
+      list-style: none;
     }
 
-    .section-eyebrow {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
+    .quick-item {
+      padding: 1.15rem 1.25rem 1.15rem 0;
+      border-bottom: 1px solid var(--ng-sanctuary-line);
+    }
+
+    @media (min-width: 780px) {
+      .quick-item {
+        border-bottom: 0;
+        border-right: 1px solid var(--ng-sanctuary-line);
+        padding: 1.25rem 1.4rem;
+      }
+      .quick-item:first-child {
+        padding-left: 0;
+      }
+      .quick-item:last-child {
+        border-right: 0;
+        padding-right: 0;
+      }
+    }
+
+    .quick-label {
+      display: block;
+      font-size: 0.73rem;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
-      color: var(--ng-brand);
-      margin: 0 0 4px;
+      color: var(--ng-sanctuary-gold);
+      margin-bottom: 0.25rem;
     }
 
-    h2 {
-      font-size: 1.38rem;
-      line-height: 1.35;
+    .quick-val {
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--ng-sanctuary-ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .quick-val a {
+      text-decoration: none;
+      border-bottom: 1px solid rgba(246, 242, 234, 0.35);
+      padding-bottom: 1px;
+    }
+
+    .quick-val a:hover {
+      border-color: var(--ng-sanctuary-gold);
+    }
+
+    /* ================= Editorial Sections ================= */
+    .section {
+      padding-block: clamp(3.5rem, 6vw, 5.25rem);
+    }
+
+    .section-divider {
+      border-top: 1px solid var(--ng-hairline);
+    }
+
+    .section-linen {
+      background: var(--ng-linen);
+      border-block: 1px solid var(--ng-hairline);
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ng-gold);
+      margin: 0 0 0.65rem;
+    }
+
+    .kicker::before {
+      content: "";
+      width: 1.5rem;
+      height: 1px;
+      background: currentColor;
+    }
+
+    .section-title {
+      font-family: var(--ng-font-serif);
+      font-size: clamp(1.55rem, 1.15rem + 1.4vw, 2.15rem);
+      font-weight: 700;
+      line-height: 1.32;
       letter-spacing: -0.02em;
-      margin: 0 0 6px;
+      margin: 0 0 0.75rem;
     }
 
-    .section-sub {
+    .section-desc {
+      margin: 0;
+      color: var(--ng-muted);
+      max-width: 58ch;
+      font-size: 0.98rem;
+    }
+
+    /* Section 1: 1977 - 2027 Heritage & Vision Split */
+    .editorial-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.5rem 4rem;
+      align-items: start;
+    }
+
+    @media (min-width: 820px) {
+      .editorial-split {
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      }
+    }
+
+    .year-mark {
+      font-family: var(--ng-font-display);
+      font-size: clamp(2.8rem, 2rem + 3vw, 4.4rem);
+      font-weight: 500;
+      font-style: italic;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: var(--ng-forest);
+      margin: 0 0 1rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .heritage-quote {
+      margin: 1.5rem 0 0;
+      padding-left: 1.15rem;
+      border-left: 2px solid var(--ng-gold);
+      font-family: var(--ng-font-serif);
+      font-size: 0.98rem;
+      color: var(--ng-muted);
+      line-height: 1.85;
+    }
+
+    .pillar-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--ng-hairline);
+    }
+
+    .pillar-item {
+      display: grid;
+      grid-template-columns: 2.5rem 1fr;
+      gap: 1rem;
+      padding-block: 1.45rem;
+      border-bottom: 1px solid var(--ng-hairline);
+    }
+
+    .pillar-num {
+      font-family: var(--ng-font-display);
+      font-size: 1.45rem;
+      font-style: italic;
+      color: var(--ng-gold);
+      line-height: 1.2;
+    }
+
+    .pillar-item h3 {
+      font-family: var(--ng-font-serif);
+      font-size: 1.15rem;
+      margin: 0 0 0.4rem;
+      font-weight: 700;
+    }
+
+    .pillar-item p {
       margin: 0;
       color: var(--ng-muted);
       font-size: 0.94rem;
     }
 
-    /* Cards & Grids */
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
+    /* Section 2: Worship Schedule (Interactive Editorial Tabs + Swiss Timetable) */
+    .section-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.25rem 2rem;
+      margin-bottom: 2.25rem;
     }
 
-    .two-col {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--ng-surface);
-      border: 1px solid var(--ng-line);
-      border-radius: 14px;
-      padding: 20px 22px;
-    }
-
-    .card-tag {
-      display: inline-block;
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: var(--ng-brand);
-      background: var(--ng-brand-soft);
-      padding: 2px 9px;
+    .tab-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      padding: 0.3rem;
       border-radius: 999px;
-      margin-bottom: 10px;
+      background: var(--ng-linen);
+      border: 1px solid var(--ng-hairline);
     }
 
-    .card h3 {
-      font-size: 1.06rem;
-      margin: 0 0 8px;
-      letter-spacing: -0.015em;
-    }
-
-    .card p {
-      margin: 0;
+    .tab-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
       color: var(--ng-muted);
-      font-size: 0.93rem;
+      font-family: var(--ng-font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.5rem 1.05rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
-    /* Tables */
-    .table-card {
-      background: var(--ng-surface);
-      border: 1px solid var(--ng-line);
-      border-radius: 14px;
-      overflow: hidden;
+    .tab-btn:hover {
+      color: var(--ng-ink);
     }
 
-    .table-card-title {
-      padding: 14px 20px;
-      font-size: 0.98rem;
+    .tab-btn[aria-selected="true"] {
+      background: var(--ng-forest);
+      color: var(--ng-surface);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .tab-btn[aria-selected="true"] {
+        color: #102018;
+      }
+    }
+
+    .schedule-board {
+      border-top: 1.5px solid var(--ng-ink);
+    }
+
+    .schedule-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 0.9fr);
+      align-items: baseline;
+      gap: 0.5rem 1.5rem;
+      padding-block: 1.2rem;
+      border-bottom: 1px solid var(--ng-hairline);
+      transition: background-color 0.18s ease;
+    }
+
+    .schedule-row[hidden] {
+      display: none;
+    }
+
+    .schedule-row:hover {
+      background: var(--ng-forest-soft);
+      padding-inline: 0.75rem;
+      margin-inline: -0.75rem;
+      border-radius: 8px;
+    }
+
+    .sch-name {
+      font-family: var(--ng-font-serif);
+      font-size: 1.1rem;
       font-weight: 700;
-      background: var(--ng-surface-soft);
-      border-bottom: 1px solid var(--ng-line);
-      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.45rem;
     }
 
-    .table-wrap {
-      overflow-x: auto;
+    .sch-badge {
+      font-family: var(--ng-font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--ng-forest);
+      background: var(--ng-forest-soft);
+      padding: 0.12rem 0.55rem;
+      border-radius: 999px;
     }
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
+    .sch-time {
+      font-family: var(--ng-font-display);
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--ng-forest);
+      font-variant-numeric: tabular-nums;
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+
+    .sch-day {
+      font-family: var(--ng-font-sans);
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--ng-muted);
+    }
+
+    .sch-place {
+      font-size: 0.92rem;
+      color: var(--ng-muted);
+      text-align: right;
+    }
+
+    @media (max-width: 680px) {
+      .schedule-row {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+      }
+      .sch-place {
+        text-align: left;
+      }
+    }
+
+    /* Section 3: Namgang Cultural Center Feature Band */
+    .culture-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.25rem 3.5rem;
+      align-items: start;
+    }
+
+    @media (min-width: 840px) {
+      .culture-layout {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      }
+    }
+
+    .culture-meta {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--ng-hairline);
+      display: grid;
+      gap: 0.5rem;
       font-size: 0.92rem;
     }
 
-    th, td {
-      text-align: left;
-      padding: 11px 18px;
-      border-bottom: 1px solid var(--ng-line);
-      vertical-align: top;
+    .culture-meta a {
+      color: var(--ng-forest);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
     }
 
-    tr:last-child td {
-      border-bottom: 0;
+    .culture-meta a:hover {
+      opacity: 0.8;
     }
 
-    th {
+    .culture-meta-en {
       font-size: 0.82rem;
-      font-weight: 600;
       color: var(--ng-muted);
+      margin-top: 0.25rem;
+    }
+
+    .course-card {
       background: var(--ng-surface);
+      border: 1px solid var(--ng-hairline);
+      border-radius: 16px;
+      padding: 1.65rem 1.85rem;
     }
 
-    .time-cell {
-      font-weight: 600;
-      white-space: nowrap;
+    .course-card-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      margin-bottom: 0.4rem;
+      border-bottom: 1px solid var(--ng-hairline);
     }
 
-    /* Staff list */
-    .staff-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 12px;
+    .course-card-head h3 {
+      font-family: var(--ng-font-serif);
+      font-size: 1.12rem;
+      margin: 0;
+    }
+
+    .course-card-head span {
+      font-size: 0.78rem;
+      color: var(--ng-muted);
+    }
+
+    .course-list {
       list-style: none;
       margin: 0;
       padding: 0;
     }
 
-    .staff-item {
-      background: var(--ng-surface);
-      border: 1px solid var(--ng-line);
-      border-radius: 12px;
-      padding: 14px 16px;
+    .course-list li {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.35rem 1rem;
+      padding-block: 0.9rem;
+      border-bottom: 1px solid var(--ng-hairline);
+    }
+
+    .course-list li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0.15rem;
+    }
+
+    .course-title {
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+
+    .course-day {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ng-forest);
+      background: var(--ng-forest-soft);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Section 4: Pastoral Staff Directory */
+    .staff-directory {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 1.5rem 1.75rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+
+    .staff-card {
+      border-top: 1.5px solid var(--ng-hairline);
+      padding-top: 1rem;
+    }
+
+    .staff-card:first-child {
+      border-top-color: var(--ng-forest);
+    }
+
+    .staff-en {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ng-gold);
+      margin-bottom: 0.2rem;
     }
 
     .staff-role {
       display: block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--ng-brand);
-      margin-bottom: 2px;
+      font-size: 0.82rem;
+      color: var(--ng-muted);
+      margin-bottom: 0.3rem;
     }
 
     .staff-name {
-      font-size: 0.98rem;
+      font-family: var(--ng-font-serif);
+      font-size: 1.2rem;
       font-weight: 700;
     }
 
-    /* Culture highlight */
-    .highlight-box {
-      background: var(--ng-surface);
-      border: 1px solid var(--ng-line);
-      border-left: 4px solid var(--ng-brand);
-      border-radius: 14px;
-      padding: 22px 24px;
+    /* Section 5: Location & Official Info Ledger */
+    .ledger-grid {
       display: grid;
-      gap: 16px;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.5rem 3.5rem;
+      align-items: start;
     }
 
-    .highlight-box p {
-      margin: 0;
+    @media (min-width: 840px) {
+      .ledger-grid {
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      }
     }
 
-    .highlight-contact {
-      font-size: 0.92rem;
-      color: var(--ng-muted);
-    }
-
-    /* Info Definition List */
-    .info-panel {
+    .map-card {
       background: var(--ng-surface);
-      border: 1px solid var(--ng-line);
-      border-radius: 14px;
+      border: 1px solid var(--ng-hairline);
+      border-radius: 16px;
       overflow: hidden;
     }
 
-    .info-list {
-      margin: 0;
-    }
-
-    .info-row {
-      display: grid;
-      grid-template-columns: minmax(145px, 205px) 1fr;
-      gap: 6px 20px;
-      padding: 13px 22px;
-      border-bottom: 1px solid var(--ng-line);
-    }
-
-    .info-row:last-child {
-      border-bottom: 0;
-    }
-
-    .info-row dt {
-      font-weight: 600;
-      font-size: 0.92rem;
-      color: var(--ng-muted);
-    }
-
-    .info-row dd {
-      margin: 0;
-      font-size: 0.94rem;
-    }
-
-    .en-note {
+    .map-art {
       display: block;
+      width: 100%;
+      height: auto;
+      background: var(--ng-linen);
+      border-bottom: 1px solid var(--ng-hairline);
+    }
+
+    .map-body {
+      padding: 1.4rem 1.6rem;
+    }
+
+    .map-address {
+      font-family: var(--ng-font-serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 0 0 0.25rem;
+    }
+
+    .map-address-en {
       font-size: 0.82rem;
       color: var(--ng-muted);
-      margin-top: 2px;
+      margin: 0 0 0.85rem;
     }
 
-    /* Footer */
-    .site-footer {
-      background: var(--ng-surface);
-      border-top: 1px solid var(--ng-line);
-      padding-block: 30px;
+    .map-transit {
+      font-size: 0.9rem;
       color: var(--ng-muted);
+      margin: 0 0 1.15rem;
+    }
+
+    .map-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.5rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--ng-hairline);
+      background: var(--ng-paper);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--ng-ink);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .map-btn:hover {
+      border-color: var(--ng-forest);
+      color: var(--ng-forest);
+    }
+
+    .org-ledger {
+      border-top: 1.5px solid var(--ng-ink);
+      margin: 0;
+    }
+
+    .org-row {
+      display: grid;
+      grid-template-columns: minmax(120px, 165px) 1fr;
+      gap: 0.35rem 1.25rem;
+      padding-block: 1rem;
+      border-bottom: 1px solid var(--ng-hairline);
+    }
+
+    .org-row dt {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ng-muted);
+    }
+
+    .org-row dd {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .org-en {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--ng-muted);
+      margin-top: 0.15rem;
+    }
+
+    @media (max-width: 560px) {
+      .org-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ================= Footer ================= */
+    .site-footer {
+      background: var(--ng-sanctuary-bg-deep);
+      color: var(--ng-sanctuary-muted);
+      padding-block: 3rem 2.75rem;
       font-size: 0.86rem;
     }
 
-    .footer-grid {
-      display: grid;
-      gap: 8px;
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.5rem 2.5rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--ng-sanctuary-line);
     }
 
-    .footer-title {
+    .footer-brand {
+      font-family: var(--ng-font-serif);
+      font-size: 1.12rem;
       font-weight: 700;
-      color: var(--ng-text);
-      font-size: 0.95rem;
+      color: var(--ng-sanctuary-ink);
+      margin: 0 0 0.4rem;
+    }
+
+    .footer-info {
       margin: 0;
+      line-height: 1.85;
     }
 
-    .footer-meta {
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      list-style: none;
       margin: 0;
-      line-height: 1.8;
+      padding: 0;
     }
 
-    .footer-legal {
-      margin: 8px 0 0;
-      padding-top: 12px;
-      border-top: 1px solid var(--ng-line);
-      font-size: 0.8rem;
+    .footer-links a {
+      color: var(--ng-sanctuary-ink);
+      text-decoration: none;
+      font-size: 0.88rem;
     }
 
-    @media (max-width: 600px) {
-      .hero {
-        padding-block: 34px 30px;
-      }
-      .info-row {
-        grid-template-columns: 1fr;
-        gap: 4px;
-        padding: 12px 16px;
-      }
-      th, td {
-        padding: 10px 14px;
-      }
+    .footer-links a:hover {
+      color: var(--ng-sanctuary-gold);
+    }
+
+    .footer-bottom {
+      margin: 1.25rem 0 0;
+      font-size: 0.78rem;
+      line-height: 1.7;
+      color: rgba(246, 242, 234, 0.58);
     }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">본문으로 바로가기</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" id="top">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-            <path d="M12 3v18M6 9h12" />
-          </svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-ko">남강교회</span>
-          <span class="brand-en">기독교 한국 침례회 · <span lang="en">Namgang Church</span></span>
-        </span>
-      </a>
-      <nav class="site-nav" aria-label="주요 메뉴">
-        <ul>
-          <li><a href="#worship">예배 안내</a></li>
-          <li><a href="#culture">남강문화센터</a></li>
-          <li><a href="#staff">교역자</a></li>
-          <li><a href="#org-info">단체·오시는 길</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <div class="sanctuary-wrap" id="top">
+    <div class="sanctuary-bg" aria-hidden="true"></div>
+    <!-- Subtle Architectural Light Aperture Graphic (Church of the Light inspired) -->
+    <svg class="sanctuary-aperture" viewBox="0 0 460 620" fill="none" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <defs>
+        <linearGradient id="beamV" x1="250" y1="0" x2="250" y2="620" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#f3dfba" stop-opacity="0.34" />
+          <stop offset="55%" stop-color="#d8bc88" stop-opacity="0.14" />
+          <stop offset="100%" stop-color="#d8bc88" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="beamH" x1="60" y1="220" x2="460" y2="220" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#d8bc88" stop-opacity="0" />
+          <stop offset="50%" stop-color="#f3dfba" stop-opacity="0.28" />
+          <stop offset="100%" stop-color="#d8bc88" stop-opacity="0.06" />
+        </linearGradient>
+      </defs>
+      <!-- Subtle architectural grid lines -->
+      <line x1="250" y1="0" x2="250" y2="620" stroke="#d8bc88" stroke-opacity="0.22" stroke-width="1" />
+      <line x1="90" y1="220" x2="460" y2="220" stroke="#d8bc88" stroke-opacity="0.22" stroke-width="1" />
+      <circle cx="250" cy="220" r="142" stroke="#d8bc88" stroke-opacity="0.14" stroke-width="1" />
+      <circle cx="250" cy="220" r="210" stroke="#f6f2ea" stroke-opacity="0.07" stroke-width="1" />
+      <!-- Soft diffused light cross -->
+      <rect x="236" y="42" width="28" height="440" rx="14" fill="url(#beamV)" />
+      <rect x="115" y="206" width="270" height="28" rx="14" fill="url(#beamH)" />
+    </svg>
 
-  <main id="main-content">
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+              <path d="M12 3v18M6.5 9.5h11" />
+            </svg>
+          </span>
+          <span class="brand-lockup">
+            <span class="brand-name">남강교회</span>
+            <span class="brand-sub">기독교 한국 침례회 · <span lang="en">Namgang Church</span></span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="주요 메뉴">
+          <ul>
+            <li><a href="#vision">교회 소개</a></li>
+            <li><a href="#worship">예배 안내</a></li>
+            <li><a href="#culture">남강문화센터</a></li>
+            <li><a href="#staff">교역자</a></li>
+            <li><a href="#location">오시는 길</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
     <section class="hero">
-      <div class="container">
-        <span class="badge">기독교 한국 침례회 · 1977년 3월 20일 창립</span>
-        <h1>
-          복음의 능력으로 새 시대를 여는 남강교회
-          <span class="hero-en" lang="en">Namgang Church (Korea Baptist Convention) — Registered Nonprofit Organization in Seoul, South Korea</span>
-        </h1>
-        <p class="hero-desc">
-          서울특별시 성동구 옥수동에 자리한 남강교회는 1977년 창립 이래 예배와 신앙 공동체를 세우며,
-          부설 남강문화센터와 국내·해외 선교 및 구제 사역을 통해 지역사회와 이웃을 섬기는 비영리 종교단체입니다.
+      <div class="shell">
+        <div class="hero-eyebrow-row">
+          <span lang="en">Since 1977</span>
+          <span class="hero-eyebrow-rule" aria-hidden="true"></span>
+          <span>기독교 한국 침례회 · 서울 옥수동</span>
+        </div>
+        <h1>복음의 능력으로<br>새 시대를 여는 교회</h1>
+        <p class="hero-verse">사도행전 19:20 · 주님이 칭찬하시는 남강교회</p>
+        <p class="hero-lead">
+          1977년 3월 20일 서울 성동구 옥수동에 세워진 남강교회는 말씀과 예배로 신앙 공동체를 이루며,
+          부설 남강문화센터와 선교·구제 사역을 통해 지역사회와 이웃을 섬기는 비영리 종교단체입니다.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#worship">예배 시간 안내</a>
-          <a class="btn btn-secondary" href="#culture">남강문화센터</a>
-          <a class="btn btn-secondary" href="https://youtube.com/channel/UCCqO9xUDityoUlt_Ho5BP-A" target="_blank" rel="noopener noreferrer">공식 YouTube 채널</a>
+          <a class="btn btn-ivory" href="#worship">예배 시간 보기</a>
+          <a class="btn btn-ghost-light" href="https://youtube.com/channel/UCCqO9xUDityoUlt_Ho5BP-A" target="_blank" rel="noopener noreferrer">
+            공식 YouTube 설교 ↗
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="mission">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-eyebrow" lang="en">Vision &amp; Ministry</p>
-          <h2>교회 비전과 사역</h2>
-          <p class="section-sub">주님이 칭찬하시는 건강한 교회, 지역과 열방을 섬기는 공동체를 지향합니다.</p>
-        </div>
-        <div class="card-grid">
-          <article class="card">
-            <span class="card-tag">예배 · 양육</span>
-            <h3>말씀과 기도의 공동체</h3>
-            <p>
-              주일예배, 새벽예배, 수요예배, 금요기도회와 매일의 묵상·성경 읽기·한마음 공동체 기도를 통해 성도들의 경건의 삶을 함께 훈련합니다.
-            </p>
-          </article>
-          <article class="card">
-            <span class="card-tag">지역사회 섬김</span>
-            <h3>부설 남강문화센터</h3>
-            <p>
-              영유아·어린이·임산부·성인 등 옥수동과 성동구 지역 주민 누구나 참여할 수 있는 비영리 문화·교육 강좌를 연중 운영합니다.
-            </p>
-          </article>
-          <article class="card">
-            <span class="card-tag">선교 · 구제</span>
-            <h3>국내·해외 선교와 나눔</h3>
-            <p>
-              목장 공동체와 성도들이 한마음으로 국내 개척교회 및 해외 선교지를 후원하고 어려운 이웃을 돕는 구제 사역에 동참합니다.
-            </p>
-          </article>
-        </div>
+    <div class="quick-ribbon" aria-label="핵심 안내">
+      <div class="shell">
+        <ul class="quick-grid">
+          <li class="quick-item">
+            <span class="quick-label" lang="en">Sunday Worship</span>
+            <span class="quick-val">주일예배 09:00 · 11:00</span>
+          </li>
+          <li class="quick-item">
+            <span class="quick-label" lang="en">Location</span>
+            <span class="quick-val">서울 성동구 독서당로40길 31</span>
+          </li>
+          <li class="quick-item">
+            <span class="quick-label" lang="en">Contact</span>
+            <span class="quick-val"><a href="tel:02-2298-4469">02-2298-4469</a></span>
+          </li>
+          <li class="quick-item">
+            <span class="quick-label" lang="en">Community Center</span>
+            <span class="quick-val"><a href="#culture">부설 남강문화센터 안내 →</a></span>
+          </li>
+        </ul>
       </div>
-    </section>
+    </div>
+  </div>
 
-    <section class="section" id="worship">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-eyebrow" lang="en">Worship Schedule</p>
-          <h2>예배 및 모임 안내</h2>
-          <p class="section-sub">모든 예배와 모임은 남강교회(서울 성동구 독서당로40길 31)에서 드립니다.</p>
-        </div>
-        <div class="two-col">
-          <div class="table-card">
-            <h3 class="table-card-title">주일예배 및 주중 예배</h3>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">구분</th>
-                    <th scope="col">시간</th>
-                    <th scope="col">비고</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>주일 1부 예배</td>
-                    <td class="time-cell">주일 오전 9시</td>
-                    <td>본당</td>
-                  </tr>
-                  <tr>
-                    <td>주일 2부 예배</td>
-                    <td class="time-cell">주일 오전 11시</td>
-                    <td>본당</td>
-                  </tr>
-                  <tr>
-                    <td>새벽예배</td>
-                    <td class="time-cell">매일 오전 5시</td>
-                    <td>본당</td>
-                  </tr>
-                  <tr>
-                    <td>수요예배</td>
-                    <td class="time-cell">수요일 오전 11시</td>
-                    <td>어머니 기도회</td>
-                  </tr>
-                  <tr>
-                    <td>금요기도회</td>
-                    <td class="time-cell">금요일 저녁 9시</td>
-                    <td>본당</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          <div class="table-card">
-            <h3 class="table-card-title">교육부서 및 공동체 모임</h3>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">부서 / 모임</th>
-                    <th scope="col">시간</th>
-                    <th scope="col">장소</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>유치부 예배</td>
-                    <td class="time-cell">주일 오전 11시</td>
-                    <td>1층 유치부실</td>
-                  </tr>
-                  <tr>
-                    <td>초등부 예배</td>
-                    <td class="time-cell">주일 오전 11시</td>
-                    <td>1층 초등부실</td>
-                  </tr>
-                  <tr>
-                    <td>소년부 예배</td>
-                    <td class="time-cell">주일 오전 11시</td>
-                    <td>1층 교육관</td>
-                  </tr>
-                  <tr>
-                    <td>청년 목장 모임</td>
-                    <td class="time-cell">주일 오후 1시</td>
-                    <td>교회 내 지정실</td>
-                  </tr>
-                  <tr>
-                    <td>목장 모임</td>
-                    <td class="time-cell">주일 오후 12:30~2:30</td>
-                    <td>각 목장별</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="culture">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-eyebrow" lang="en">Namgang Cultural Center</p>
-          <h2>지역사회 섬김 · 남강문화센터</h2>
-          <p class="section-sub">남강교회가 지역 주민을 위해 운영하는 비영리 문화·교육 공간입니다.</p>
-        </div>
-        <div class="highlight-box">
-          <p>
-            <strong>남강문화센터</strong>는 남강교회(등록번호 206-82-60956)가 지역사회 섬김과 평생교육 나눔을 위해
-            직접 운영하는 부설 문화센터입니다. 영유아·어린이·임산부·성인을 위한 다양한 정기 강좌를 진행하고 있습니다.
+  <main id="main-content">
+    <!-- 1. Heritage & Vision -->
+    <section class="section" id="vision">
+      <div class="shell editorial-split">
+        <div>
+          <p class="kicker" lang="en">Heritage &amp; Vision</p>
+          <p class="year-mark" aria-label="1977년부터 2027년까지">1977 — 2027</p>
+          <h2 class="section-title">반세기 동안 옥수동과 함께 걸어온<br>따뜻한 신앙 공동체</h2>
+          <p class="section-desc">
+            받은 은혜를 교회 안에 머무르게 하지 않고, 세상과 이웃을 향해 흘려보내는 복음의 통로가 되기를 소망합니다.
           </p>
-          <div class="table-card">
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">운영 강좌</th>
-                    <th scope="col">요일 안내</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>프뢰벨 가베(은물)</td>
-                    <td class="time-cell">월요일 ~ 토요일</td>
-                  </tr>
-                  <tr>
-                    <td>트니트니</td>
-                    <td class="time-cell">월요일</td>
-                  </tr>
-                  <tr>
-                    <td>아꽁아꽁 맛사지 · 연주하는 아기새 · 임산부/성인 힐링요가</td>
-                    <td class="time-cell">화요일</td>
-                  </tr>
-                  <tr>
-                    <td>진더 피아노</td>
-                    <td class="time-cell">목, 금, 토요일</td>
-                  </tr>
-                  <tr>
-                    <td>줄리스영어발레 · 리티닝댄스</td>
-                    <td class="time-cell">토요일</td>
-                  </tr>
-                </tbody>
-              </table>
+          <blockquote class="heritage-quote">
+            성도들이 서로 사랑하고 기도로 하나 되어, 우리 교회가 내딛는 걸음마다 하나님 나라의 참된 이야기가 더욱 깊고 넓게 꽃피우기를 기도합니다.
+          </blockquote>
+        </div>
+
+        <ol class="pillar-list">
+          <li class="pillar-item">
+            <span class="pillar-num" aria-hidden="true">01</span>
+            <div>
+              <h3>말씀과 기도로 세워지는 예배 공동체</h3>
+              <p>
+                주일예배와 새벽·수요·금요 기도회는 물론, 매일의 묵상(큐티)·성경 읽기·한마음 공동체 기도를 통해 일상 속 경건의 삶을 함께 훈련합니다.
+              </p>
             </div>
+          </li>
+          <li class="pillar-item">
+            <span class="pillar-num" aria-hidden="true">02</span>
+            <div>
+              <h3>지역사회를 향한 열린 공간, 남강문화센터</h3>
+              <p>
+                교회의 공간을 이웃에게 열어 영유아·어린이·임산부·성인을 위한 비영리 교육·문화 강좌를 운영하며 옥수동 지역 공동체와 소통합니다.
+              </p>
+            </div>
+          </li>
+          <li class="pillar-item">
+            <span class="pillar-num" aria-hidden="true">03</span>
+            <div>
+              <h3>다음 세대 양육과 국내·해외 선교 나눔</h3>
+              <p>
+                유치부·초등부·소년부·청년 목장에 이르는 다음 세대를 믿음으로 품고, 목장 공동체가 함께 국내·해외 선교지와 어려운 이웃을 돕는 구제 사역에 동참합니다.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 2. Worship Schedule -->
+    <section class="section section-divider" id="worship">
+      <div class="shell">
+        <div class="section-head-row">
+          <div>
+            <p class="kicker" lang="en">Worship &amp; Fellowship</p>
+            <h2 class="section-title">예배 및 모임 안내</h2>
+            <p class="section-desc">처음 오시는 분도 편안하게 예배와 공동체 모임에 함께하실 수 있습니다.</p>
           </div>
-          <p class="highlight-contact">
-            강좌 및 수강 문의: <a href="tel:02-2298-4469">02-2298-4469</a> ·
-            <a href="mailto:namgangculture@gmail.com">namgangculture@gmail.com</a>
-            <span class="en-note" lang="en">Namgang Cultural Center is a nonprofit community education program operated by Namgang Church (culture.namgangch.or.kr).</span>
-          </p>
+          <div class="tab-bar" role="tablist" aria-label="예배 분류 선택">
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-filter="all">전체</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="main">주일·주중 예배</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="edu">교육부서·목장</button>
+          </div>
+        </div>
+
+        <div class="schedule-board" id="schedule-list">
+          <div class="schedule-row" data-group="main">
+            <div class="sch-name">주일 1부 예배 <span class="sch-badge">주일</span></div>
+            <div class="sch-time">09:00 <span class="sch-day">주일 오전 9시</span></div>
+            <div class="sch-place">남강교회 본당</div>
+          </div>
+          <div class="schedule-row" data-group="main">
+            <div class="sch-name">주일 2부 예배 <span class="sch-badge">주일</span></div>
+            <div class="sch-time">11:00 <span class="sch-day">주일 오전 11시</span></div>
+            <div class="sch-place">남강교회 본당</div>
+          </div>
+          <div class="schedule-row" data-group="main">
+            <div class="sch-name">새벽예배 <span class="sch-badge">매일</span></div>
+            <div class="sch-time">05:00 <span class="sch-day">매일 오전 5시</span></div>
+            <div class="sch-place">남강교회 본당</div>
+          </div>
+          <div class="schedule-row" data-group="main">
+            <div class="sch-name">수요예배 <span class="sch-badge">주중</span></div>
+            <div class="sch-time">11:00 <span class="sch-day">수요일 오전 11시</span></div>
+            <div class="sch-place">어머니 기도회</div>
+          </div>
+          <div class="schedule-row" data-group="main">
+            <div class="sch-name">금요기도회 <span class="sch-badge">주중</span></div>
+            <div class="sch-time">21:00 <span class="sch-day">금요일 저녁 9시</span></div>
+            <div class="sch-place">남강교회 본당</div>
+          </div>
+          <div class="schedule-row" data-group="edu">
+            <div class="sch-name">유치부 예배 <span class="sch-badge">교육부서</span></div>
+            <div class="sch-time">11:00 <span class="sch-day">주일 오전 11시</span></div>
+            <div class="sch-place">1층 유치부실</div>
+          </div>
+          <div class="schedule-row" data-group="edu">
+            <div class="sch-name">초등부 예배 <span class="sch-badge">교육부서</span></div>
+            <div class="sch-time">11:00 <span class="sch-day">주일 오전 11시</span></div>
+            <div class="sch-place">1층 초등부실</div>
+          </div>
+          <div class="schedule-row" data-group="edu">
+            <div class="sch-name">소년부 예배 <span class="sch-badge">교육부서</span></div>
+            <div class="sch-time">11:00 <span class="sch-day">주일 오전 11시</span></div>
+            <div class="sch-place">1층 교육관</div>
+          </div>
+          <div class="schedule-row" data-group="edu">
+            <div class="sch-name">목장 모임 <span class="sch-badge">공동체</span></div>
+            <div class="sch-time">12:30 <span class="sch-day">주일 오후 12:30 ~ 2:30</span></div>
+            <div class="sch-place">각 목장별 지정 장소</div>
+          </div>
+          <div class="schedule-row" data-group="edu">
+            <div class="sch-name">청년 목장 모임 <span class="sch-badge">청년</span></div>
+            <div class="sch-time">13:00 <span class="sch-day">주일 오후 1시</span></div>
+            <div class="sch-place">교회 내 지정실</div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- 3. Namgang Cultural Center -->
+    <section class="section section-linen" id="culture">
+      <div class="shell culture-layout">
+        <div>
+          <p class="kicker" lang="en">Namgang Cultural Center</p>
+          <h2 class="section-title">이웃과 함께 배우고 자라는<br>남강문화센터</h2>
+          <p class="section-desc">
+            남강교회(등록번호 206-82-60956)가 지역사회 섬김과 평생교육 나눔을 위해 직접 운영하는 부설 비영리 문화·교육 센터입니다.
+            옥수동과 성동구 지역 주민 누구나 분기별 정규 강좌에 참여하실 수 있습니다.
+          </p>
+          <div class="culture-meta">
+            <div>수강 및 강좌 문의: <a href="tel:02-2298-4469">02-2298-4469</a></div>
+            <div>이메일 문의: <a href="mailto:namgangculture@gmail.com">namgangculture@gmail.com</a></div>
+            <div lang="en" class="culture-meta-en">
+              Operated directly by Namgang Church as a nonprofit community education program (culture.namgangch.or.kr).
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-card-head">
+            <h3>운영 문화강좌 안내</h3>
+            <span lang="en">Weekly Programs</span>
+          </div>
+          <ul class="course-list">
+            <li>
+              <span class="course-title">프뢰벨 가베(은물)</span>
+              <span class="course-day">월 ~ 토요일</span>
+            </li>
+            <li>
+              <span class="course-title">트니트니</span>
+              <span class="course-day">월요일</span>
+            </li>
+            <li>
+              <span class="course-title">아꽁아꽁 맛사지 · 연주하는 아기새</span>
+              <span class="course-day">화요일</span>
+            </li>
+            <li>
+              <span class="course-title">임산부 · 성인 힐링요가</span>
+              <span class="course-day">화요일</span>
+            </li>
+            <li>
+              <span class="course-title">진더 피아노</span>
+              <span class="course-day">목 · 금 · 토요일</span>
+            </li>
+            <li>
+              <span class="course-title">줄리스영어발레 · 리티닝댄스</span>
+              <span class="course-day">토요일</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Pastoral Staff -->
     <section class="section" id="staff">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-eyebrow" lang="en">Pastoral Staff</p>
-          <h2>섬기는 교역자</h2>
-        </div>
-        <ul class="staff-grid">
-          <li class="staff-item">
+      <div class="shell">
+        <p class="kicker" lang="en">Pastoral Staff</p>
+        <h2 class="section-title">섬기는 교역자</h2>
+        <p class="section-desc">남강교회 예배와 다음 세대, 지역사회와 선교를 함께 섬기는 교역자입니다.</p>
+        <ul class="staff-directory">
+          <li class="staff-card">
+            <span class="staff-en" lang="en">Senior Pastor</span>
             <span class="staff-role">담임목사</span>
             <span class="staff-name">주요섭</span>
           </li>
-          <li class="staff-item">
+          <li class="staff-card">
+            <span class="staff-en" lang="en">Associate Pastor</span>
             <span class="staff-role">부목사</span>
             <span class="staff-name">박태열</span>
           </li>
-          <li class="staff-item">
+          <li class="staff-card">
+            <span class="staff-en" lang="en">Education Minister</span>
             <span class="staff-role">교육전도사</span>
             <span class="staff-name">주미가</span>
           </li>
-          <li class="staff-item">
+          <li class="staff-card">
+            <span class="staff-en" lang="en">Education Minister</span>
             <span class="staff-role">교육전도사</span>
             <span class="staff-name">함영욱</span>
           </li>
-          <li class="staff-item">
+          <li class="staff-card">
+            <span class="staff-en" lang="en">Cooperating Pastor</span>
             <span class="staff-role">협동목사</span>
             <span class="staff-name">이강명</span>
           </li>
-          <li class="staff-item">
+          <li class="staff-card">
+            <span class="staff-en" lang="en">Missionary</span>
             <span class="staff-role">선교사</span>
             <span class="staff-name">황영호</span>
           </li>
@@ -807,71 +1290,92 @@
       </div>
     </section>
 
-    <section class="section" id="org-info">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-eyebrow" lang="en">Organization &amp; Location</p>
-          <h2>공식 단체 정보 및 오시는 길</h2>
-          <p class="section-sub">남강교회의 공식 등록 정보와 위치·연락처 안내입니다.</p>
+    <!-- 5. Location & Official Organization Information -->
+    <section class="section section-divider" id="location">
+      <div class="shell">
+        <div class="section-head-row">
+          <div>
+            <p class="kicker" lang="en">Location &amp; Official Info</p>
+            <h2 class="section-title">오시는 길 및 공식 단체 정보</h2>
+            <p class="section-desc">남강교회 위치 안내와 공식 비영리단체 등록 정보입니다.</p>
+          </div>
         </div>
-        <div class="info-panel">
-          <dl class="info-list">
-            <div class="info-row">
-              <dt>단체명 / 교단</dt>
+
+        <div class="ledger-grid">
+          <div class="map-card">
+            <!-- Minimalist Architectural Neighborhood Map of Oksu-dong -->
+            <svg class="map-art" viewBox="0 0 520 230" fill="none" role="img" aria-label="옥수역 인근 남강교회 약도">
+              <rect width="520" height="230" fill="#ebe5d9" />
+              <!-- Subtle Han River curve at bottom -->
+              <path d="M0 196 Q170 176 340 192 T520 182 L520 230 L0 230 Z" fill="#d7e2dc" />
+              <!-- Roads -->
+              <path d="M0 142 C120 140 210 120 320 96 C400 78 460 72 520 68" stroke="#ffffff" stroke-width="11" stroke-linecap="round" />
+              <path d="M250 18 L272 190" stroke="#ffffff" stroke-width="7" stroke-linecap="round" />
+              <path d="M132 58 L385 152" stroke="#f7f4ee" stroke-width="4" stroke-linecap="round" />
+              <!-- Oksu Station marker -->
+              <circle cx="158" cy="134" r="6" fill="#204535" opacity="0.65" />
+              <rect x="106" y="146" width="104" height="22" rx="11" fill="#ffffff" />
+              <text x="158" y="161" text-anchor="middle" font-size="11" font-weight="600" fill="#204535" font-family="sans-serif">옥수역 (3호선·경의중앙)</text>
+              <!-- Dokseodang-ro label -->
+              <text x="382" y="68" font-size="10.5" fill="#6d695f" font-family="sans-serif">독서당로40길</text>
+              <!-- Church Pin -->
+              <circle cx="272" cy="96" r="24" fill="#204535" opacity="0.14" />
+              <circle cx="272" cy="96" r="10" fill="#204535" />
+              <circle cx="272" cy="96" r="3.5" fill="#f6f2ea" />
+              <rect x="290" y="79" width="112" height="32" rx="8" fill="#15221c" />
+              <text x="346" y="99" text-anchor="middle" font-size="12" font-weight="700" fill="#f6f2ea" font-family="serif">남강교회</text>
+            </svg>
+            <div class="map-body">
+              <p class="map-address">(04739) 서울특별시 성동구 독서당로40길 31 (옥수동)</p>
+              <p class="map-address-en" lang="en">31, Dokseodang-ro 40-gil, Seongdong-gu, Seoul 04739, Republic of Korea</p>
+              <p class="map-transit">지하철 3호선 · 경의중앙선 <strong>옥수역</strong> 인근</p>
+              <div class="map-links">
+                <a class="map-btn" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%8F%85%EC%84%9C%EB%8B%B9%EB%A1%9C40%EA%B8%B8%2031" target="_blank" rel="noopener noreferrer">네이버 지도 ↗</a>
+                <a class="map-btn" href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%8F%85%EC%84%9C%EB%8B%B9%EB%A1%9C40%EA%B8%B8%2031" target="_blank" rel="noopener noreferrer">카카오맵 ↗</a>
+                <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=31+Dokseodang-ro+40-gil+Seongdong-gu+Seoul" target="_blank" rel="noopener noreferrer">Google 지도 ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <dl class="org-ledger">
+            <div class="org-row">
+              <dt>공식 단체명</dt>
               <dd>
-                기독교 한국 침례회 남강교회 (창립 1977년 3월 20일)
-                <span class="en-note" lang="en">Namgang Church, Korea Baptist Convention (Est. March 20, 1977)</span>
+                기독교 한국 침례회 남강교회
+                <span class="org-en" lang="en">Namgang Church, Korea Baptist Convention (Est. March 20, 1977)</span>
               </dd>
             </div>
-            <div class="info-row">
-              <dt>대표자 (담임목사)</dt>
+            <div class="org-row">
+              <dt>대표자</dt>
               <dd>
-                주요섭
-                <span class="en-note" lang="en">Senior Pastor: Yo-seop Joo</span>
+                담임목사 주요섭
+                <span class="org-en" lang="en">Senior Pastor: Yo-seop Joo</span>
               </dd>
             </div>
-            <div class="info-row">
-              <dt>고유번호 / 사업자등록번호</dt>
+            <div class="org-row">
+              <dt>고유번호 / 사업자번호</dt>
               <dd>
                 206-82-60956
-                <span class="en-note" lang="en">National Tax Service of Korea Nonprofit Registration ID: 206-82-60956</span>
+                <span class="org-en" lang="en">National Tax Service of Korea Registered Nonprofit ID: 206-82-60956</span>
               </dd>
             </div>
-            <div class="info-row">
-              <dt>주소</dt>
-              <dd>
-                (04739) 서울특별시 성동구 독서당로40길 31 (옥수동)
-                <span class="en-note" lang="en">31, Dokseodang-ro 40-gil, Seongdong-gu, Seoul 04739, Republic of Korea</span>
-              </dd>
-            </div>
-            <div class="info-row">
+            <div class="org-row">
               <dt>대표 전화</dt>
               <dd><a href="tel:02-2298-4469">02-2298-4469</a></dd>
             </div>
-            <div class="info-row">
+            <div class="org-row">
               <dt>공식 이메일</dt>
               <dd>
                 <a href="mailto:namgang@namgangch.or.kr">namgang@namgangch.or.kr</a>
-                <span class="en-note">문화센터 문의: <a href="mailto:namgangculture@gmail.com">namgangculture@gmail.com</a></span>
+                <span class="org-en">문화센터: <a href="mailto:namgangculture@gmail.com">namgangculture@gmail.com</a></span>
               </dd>
             </div>
-            <div class="info-row">
-              <dt>공식 도메인 · 유튜브</dt>
+            <div class="org-row">
+              <dt>공식 도메인 · 채널</dt>
               <dd>
                 <strong>namgangch.or.kr</strong> ·
-                <a href="https://youtube.com/channel/UCCqO9xUDityoUlt_Ho5BP-A" target="_blank" rel="noopener noreferrer">남강교회 공식 YouTube 채널</a>
-                <span class="en-note" lang="en">Official domain and YouTube channel of Namgang Church and Namgang Cultural Center</span>
-              </dd>
-            </div>
-            <div class="info-row">
-              <dt>오시는 길 / 지도</dt>
-              <dd>
-                지하철 3호선 · 경의중앙선 <strong>옥수역</strong> 인근<br>
-                <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%8F%85%EC%84%9C%EB%8B%B9%EB%A1%9C40%EA%B8%B8%2031" target="_blank" rel="noopener noreferrer">네이버 지도</a>
-                &nbsp;·&nbsp;
-                <a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%8F%85%EC%84%9C%EB%8B%B9%EB%A1%9C40%EA%B8%B8%2031" target="_blank" rel="noopener noreferrer">카카오맵</a>
-                &nbsp;·&nbsp;
-                <a href="https://www.google.com/maps/search/?api=1&query=31+Dokseodang-ro+40-gil+Seongdong-gu+Seoul" target="_blank" rel="noopener noreferrer">Google 지도</a>
+                <a href="https://youtube.com/channel/UCCqO9xUDityoUlt_Ho5BP-A" target="_blank" rel="noopener noreferrer">공식 YouTube 채널 ↗</a>
+                <span class="org-en" lang="en">Official domain of Namgang Church &amp; Namgang Cultural Center</span>
               </dd>
             </div>
           </dl>
@@ -881,16 +1385,55 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <p class="footer-title">기독교 한국 침례회 남강교회 (Namgang Church)</p>
-      <p class="footer-meta">
-        대표자: 주요섭 · 고유번호/사업자등록번호: 206-82-60956 · 창립 1977년 3월 20일<br>
-        (04739) 서울특별시 성동구 독서당로40길 31(옥수동) · 대표전화: 02-2298-4469 · 이메일: namgang@namgangch.or.kr
-      </p>
-      <p class="footer-legal" lang="en">
-        © Namgang Church. <strong>namgangch.or.kr</strong> is the official domain of Namgang Church (Korea Baptist Convention), a registered nonprofit religious organization in the Republic of Korea (Registration No. 206-82-60956).
+    <div class="shell">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">기독교 한국 침례회 남강교회</p>
+          <p class="footer-info">
+            대표자: 주요섭 · 고유번호/사업자등록번호: 206-82-60956 · 창립 1977년 3월 20일<br>
+            (04739) 서울특별시 성동구 독서당로40길 31(옥수동) · 대표전화: 02-2298-4469 · 이메일: namgang@namgangch.or.kr
+          </p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#vision">교회 소개</a></li>
+          <li><a href="#worship">예배 안내</a></li>
+          <li><a href="#culture">남강문화센터</a></li>
+          <li><a href="https://youtube.com/channel/UCCqO9xUDityoUlt_Ho5BP-A" target="_blank" rel="noopener noreferrer">YouTube ↗</a></li>
+        </ul>
+      </div>
+      <p class="footer-bottom" lang="en">
+        © Namgang Church. <strong>namgangch.or.kr</strong> is the official website and domain of Namgang Church (Korea Baptist Convention), a registered nonprofit religious organization in Seoul, Republic of Korea (Registration No. 206-82-60956).
       </p>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const tabs = Array.from(document.querySelectorAll('.tab-btn'));
+      const rows = Array.from(document.querySelectorAll('#schedule-list .schedule-row'));
+
+      function selectTab(tab) {
+        const filter = tab.dataset.filter;
+        tabs.forEach((btn) => btn.setAttribute('aria-selected', String(btn === tab)));
+        rows.forEach((row) => {
+          row.hidden = filter !== 'all' && row.dataset.group !== filter;
+        });
+      }
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => selectTab(tab));
+        tab.addEventListener('keydown', (e) => {
+          let next = null;
+          if (e.key === 'ArrowRight') next = (index + 1) % tabs.length;
+          if (e.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+          if (next !== null) {
+            e.preventDefault();
+            tabs[next].focus();
+            selectTab(tabs[next]);
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
